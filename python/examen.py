@@ -1,0 +1,6 @@
+a = input("tu nombre: ")
+b = input("tu bias de k pop demon jonters: ")
+c = input("tu bias de saja boys: ")
+d = input("quien gano la batalla de k pop demon jonters: ")
+e = input ("quien es el caht gpt")
+print("hola mi nombre es",a,"mi bias es de mujer que es ",b," y de hombre es",c,"ganoel equipo",d,"una ia es",e,)
